@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: "If you use or reference this dataset in journalism, research, or software, please cite it using the metadata below."
 type: dataset
 title: "NookIndex Home Product Ownership Cost Index"
-abstract: "Open dataset tracking typical US street prices, documented recurring consumable costs (filters, bags, batteries, tape, electricity, detergent, subscriptions), editorial verdicts, and source links for 104 US home and kitchen products across 20 rankings and 4 categories."
+abstract: "Open dataset tracking typical US street prices, documented recurring consumable costs (filters, bags, batteries, tape, electricity, detergent, accessories, subscriptions), editorial verdicts, and source links for 109 US home and kitchen products across 21 rankings and 4 categories."
 authors:
   - name: "NookIndex Editorial Team"
     email: "editorial@nookindex.com"
     website: "https://nookindex.com/"
-version: "2026.12.23.1"
+version: "2026.12.23.2"
 date-released: "2026-12-23"
 license: "CC-BY-4.0"
 repository-code: "https://github.com/kicporr/ownership-cost-index"
