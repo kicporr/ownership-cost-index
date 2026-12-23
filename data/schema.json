@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nookindex.com/data/ownership-cost-index/schema.json",
+  "title": "NookIndex Home Product Ownership Cost Index Row",
+  "description": "Schema for each row of data/ownership-cost-index.csv (99 US home and kitchen products across 19 rankings and 4 categories).",
+  "type": "object",
+  "required": [
+    "category",
+    "ranking",
+    "model",
+    "price_usd",
+    "recurring_cost",
+    "verdict",
+    "ranking_url",
+    "checked"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "Top-level NookIndex category.",
+      "enum": [
+        "Cleaning Tools",
+        "Home Tech",
+        "Kitchen Gadgets",
+        "Organization"
+      ]
+    },
+    "ranking": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Full title of the NookIndex ranking containing the product."
+    },
+    "model": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact product model name."
+    },
+    "price_usd": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Typical US retail price or price range in USD (for example, '$160–$250')."
+    },
+    "recurring_cost": {
+      "type": "string",
+      "description": "Documented annual or interval-based consumable, electricity, or subscription cost note. Empty string when no recurring-cost note is listed."
+    },
+    "verdict": {
+      "type": "string",
+      "description": "Editorial verdict assigned in the ranking.",
+      "enum": [
+        "Worth It",
+        "Conditional",
+        "Skip It"
+      ]
+    },
+    "ranking_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://nookindex\\.com/rankings/",
+      "description": "Canonical URL pointing directly to the model anchor on nookindex.com."
+    },
+    "checked": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "ISO 8601 date (YYYY-MM-DD) when pricing and recurring-cost notes were last verified."
+    }
+  }
+}
