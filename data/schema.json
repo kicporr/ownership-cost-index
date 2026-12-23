@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://nookindex.com/data/ownership-cost-index/schema.json",
   "title": "NookIndex Home Product Ownership Cost Index Row",
-  "description": "Schema for each row of data/ownership-cost-index.csv (99 US home and kitchen products across 19 rankings and 4 categories).",
+  "description": "Schema for each row of data/ownership-cost-index.csv (104 US home and kitchen products across 20 rankings and 4 categories).",
   "type": "object",
   "required": [
     "category",
